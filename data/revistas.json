@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "lastUpdate": "2026-11-27T22:28:10.703899",
-    "fechaCartelera": "2026-11-27",
+    "lastUpdate": "2026-11-28T21:30:27.390177",
+    "fechaCartelera": "2026-11-28",
     "totalHipodromos": 19
   },
   "hipodromos": [
@@ -13,7 +13,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "charles-town",
@@ -23,7 +23,7 @@
         "espanol": "pdfs/ct.pdf"
       },
       "activo": true,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "delaware-park",
@@ -33,7 +33,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "delta-downs",
@@ -43,17 +43,17 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "evangeline-downs",
       "nombre": "Evangeline Downs",
       "logo": "img/winner/hip5.webp",
       "revistas": {
-        "espanol": "#"
+        "espanol": "pdfs/evd.pdf"
       },
-      "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "activo": true,
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "hawthorne-park",
@@ -63,7 +63,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "thistledown",
@@ -73,7 +73,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "mountaineer",
@@ -83,7 +83,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "assiniboia",
@@ -93,7 +93,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "belmont-park",
@@ -103,7 +103,7 @@
         "espanol": "pdfs/bel.pdf"
       },
       "activo": true,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "gulfstream-park",
@@ -113,17 +113,17 @@
         "espanol": "pdfs/gp.pdf"
       },
       "activo": true,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "parx-racing",
       "nombre": "Parx Racing",
       "logo": "img/winner/hip12.webp",
       "revistas": {
-        "espanol": "pdfs/prx.pdf"
+        "espanol": "#"
       },
-      "activo": true,
-      "ultimaActualizacion": "2026-11-27"
+      "activo": false,
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "santa-anita",
@@ -133,7 +133,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "indiana-grand",
@@ -143,7 +143,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "penn-national",
@@ -153,7 +153,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "churchill-downs",
@@ -163,7 +163,7 @@
         "espanol": "pdfs/cd.pdf"
       },
       "activo": true,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "Laurel-Park",
@@ -173,7 +173,7 @@
         "espanol": "pdfs/lrl.pdf"
       },
       "activo": true,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "Prairie-Meadows",
@@ -183,7 +183,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     },
     {
       "id": "Woodbine-T-bred",
@@ -193,7 +193,7 @@
         "espanol": "pdfs/wo.pdf"
       },
       "activo": true,
-      "ultimaActualizacion": "2026-11-27"
+      "ultimaActualizacion": "2026-11-28"
     }
   ]
 }
